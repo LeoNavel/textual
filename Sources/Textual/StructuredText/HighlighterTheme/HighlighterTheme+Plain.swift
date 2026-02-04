@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText.HighlighterTheme {
   /// A minimal theme that applies only base foreground and background colors.
   public static let plain = Self(

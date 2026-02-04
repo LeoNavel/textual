@@ -9,6 +9,7 @@ import SwiftUI
 // The presentationIntent is preserved after highlighting so pasteboard formatters can
 // reconstruct the block structure when copying code.
 
+@available(iOS 18.0, *)
 struct HighlightedTextFragment: View {
   @Environment(\.textEnvironment) private var textEnvironment
 
@@ -48,6 +49,7 @@ struct HighlightedTextFragment: View {
   }
 }
 
+@available(iOS 18.0, *)
 extension HighlightedTextFragment {
   @MainActor @Observable final class Model {
     var tokens: [CodeToken] = []

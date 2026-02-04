@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The properties of a code block passed to a `CodeBlockStyle`.
   public struct CodeBlockStyleConfiguration {
@@ -37,6 +38,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension EnvironmentValues {
   @usableFromInline
   @Entry var codeBlockStyle: any StructuredText.CodeBlockStyle = .default

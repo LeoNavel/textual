@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The properties of a block element passed to styles like paragraphs and block quotes.
   public struct BlockStyleConfiguration {

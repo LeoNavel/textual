@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 @usableFromInline
 struct ImageAttachment: Attachment {
   @usableFromInline

@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   struct Paragraph: View {
     @Environment(\.paragraphStyle) private var paragraphStyle

@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The default code block style used by ``StructuredText/DefaultStyle``.
   public struct DefaultCodeBlockStyle: CodeBlockStyle {
@@ -27,6 +28,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.CodeBlockStyle where Self == StructuredText.DefaultCodeBlockStyle {
   /// The default code block style.
   public static var `default`: Self {
@@ -34,6 +36,7 @@ extension StructuredText.CodeBlockStyle where Self == StructuredText.DefaultCode
   }
 }
 
+@available(iOS 18.0, *)
 @available(tvOS, unavailable)
 @available(watchOS, unavailable)
 #Preview {

@@ -1,6 +1,7 @@
 import SwiftUI
 
 /// Applies a font leading setting.
+@available(iOS 18.0, *)
 public struct FontLeadingProperty: TextProperty {
   private let leading: Font.Leading
 
@@ -15,6 +16,7 @@ public struct FontLeadingProperty: TextProperty {
   }
 }
 
+@available(iOS 18.0, *)
 extension TextProperty where Self == FontLeadingProperty {
   /// Applies the given leading setting to the font.
   public static func fontLeading(_ leading: Font.Leading) -> Self {

@@ -1,16 +1,19 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 protocol FontModifier: Sendable, Hashable {
   func modify(_ font: inout Font)
   func modify(_ size: inout CGFloat)
 }
 
+@available(iOS 18.0, *)
 extension FontModifier {
   func modify(_ size: inout CGFloat) {
     // do nothing
   }
 }
 
+@available(iOS 18.0, *)
 struct WeightFontModifier: FontModifier {
   var weight: Font.Weight
 
@@ -19,6 +22,7 @@ struct WeightFontModifier: FontModifier {
   }
 }
 
+@available(iOS 18.0, *)
 struct WidthFontModifier: FontModifier {
   var width: Font.Width
 
@@ -27,6 +31,7 @@ struct WidthFontModifier: FontModifier {
   }
 }
 
+@available(iOS 18.0, *)
 struct LeadingFontModifier: FontModifier {
   var leading: Font.Leading
 
@@ -54,40 +59,47 @@ struct LeadingFontModifier: FontModifier {
 
 // MARK: - Static font modifiers
 
+@available(iOS 18.0, *)
 protocol StaticFontModifier: FontModifier {
   init()
 }
 
+@available(iOS 18.0, *)
 struct BoldFontModifier: StaticFontModifier {
   func modify(_ font: inout Font) {
     font = font.bold()
   }
 }
 
+@available(iOS 18.0, *)
 struct ItalicFontModifier: StaticFontModifier {
   func modify(_ font: inout Font) {
     font = font.italic()
   }
 }
 
+@available(iOS 18.0, *)
 struct MonospacedFontModifier: StaticFontModifier {
   func modify(_ font: inout Font) {
     font = font.monospaced()
   }
 }
 
+@available(iOS 18.0, *)
 struct MonospacedDigitFontModifier: StaticFontModifier {
   func modify(_ font: inout Font) {
     font = font.monospacedDigit()
   }
 }
 
+@available(iOS 18.0, *)
 struct LowercaseSmallCapsFontModifier: StaticFontModifier {
   func modify(_ font: inout Font) {
     font = font.lowercaseSmallCaps()
   }
 }
 
+@available(iOS 18.0, *)
 struct UppercaseSmallCapsFontModifier: StaticFontModifier {
   func modify(_ font: inout Font) {
     font = font.uppercaseSmallCaps()

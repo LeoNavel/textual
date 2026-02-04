@@ -1,5 +1,6 @@
 import Foundation
 
+@available(iOS 18.0, *)
 extension AttributedStringMarkdownParser {
   /// A syntax extension that replaces matched tokens after Markdown parsing.
   public struct SyntaxExtension {
@@ -12,6 +13,7 @@ extension AttributedStringMarkdownParser {
   }
 }
 
+@available(iOS 18.0, *)
 extension AttributedStringMarkdownParser.SyntaxExtension {
   /// Replaces `:shortcode:` sequences using the provided custom emoji definitions.
   public static func emoji(_ emoji: Set<Emoji>) -> Self {

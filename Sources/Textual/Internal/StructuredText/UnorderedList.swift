@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   struct UnorderedList: View {
     @Environment(\.listItemSpacing) private var listItemSpacing
@@ -32,6 +33,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText {
   fileprivate struct UnorderedListItem: View {
     @Environment(\.listItemStyle) private var listItemStyle

@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 struct ImageView: View {
   private let content: Image
 
@@ -19,6 +20,7 @@ struct ImageView: View {
 
 // MARK: - AnimatedImageView
 
+@available(iOS 18.0, *)
 private struct AnimatedImageView: View {
   @State private var clock: AnimationClock
 
@@ -125,6 +127,7 @@ extension AnimationClock {
 
 // MARK: - Preview
 
+@available(iOS 18.0, *)
 #Preview("JPEG") {
   @Previewable @State var image: Image?
 
@@ -144,6 +147,7 @@ extension AnimationClock {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview("GIF") {
   @Previewable @State var image: Image?
 
@@ -166,6 +170,7 @@ extension AnimationClock {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview("APNG") {
   @Previewable @State var image: Image?
 
@@ -188,6 +193,7 @@ extension AnimationClock {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview("webP") {
   @Previewable @State var image: Image?
 
@@ -207,6 +213,7 @@ extension AnimationClock {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview("HEIC") {
   @Previewable @State var image: Image?
 

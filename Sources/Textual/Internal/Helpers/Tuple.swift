@@ -1,5 +1,6 @@
 import Foundation
 
+@available(iOS 18.0, *)
 struct Tuple<each V: Equatable>: Equatable {
   var values: (repeat each V)
 

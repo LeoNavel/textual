@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// A style that controls how `StructuredText` renders paragraphs.
   ///
@@ -15,6 +16,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension EnvironmentValues {
   @usableFromInline
   @Entry var paragraphStyle: any StructuredText.ParagraphStyle = .default

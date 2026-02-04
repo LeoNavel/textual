@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 struct WithFontScaledValue<Value, Content>: View where Value: FontScalable, Content: View {
   @Environment(\.textEnvironment) private var environment
 

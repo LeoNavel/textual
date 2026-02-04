@@ -1,6 +1,7 @@
 import SwiftUI
 
 /// Uses monospaced digits.
+@available(iOS 18.0, *)
 public struct MonospacedDigitProperty: TextProperty {
   /// Creates a monospaced digit property.
   public init() {}
@@ -11,6 +12,7 @@ public struct MonospacedDigitProperty: TextProperty {
   }
 }
 
+@available(iOS 18.0, *)
 extension TextProperty where Self == MonospacedDigitProperty {
   /// Uses monospaced digits.
   public static var monospacedDigit: Self { .init() }

@@ -2,6 +2,7 @@
   import UIKit
   import LinkPresentation
 
+  @available(iOS 18.0, *)
   final class TextActivityItemSource: NSObject, UIActivityItemSource {
     let transferableText: TransferableText
 

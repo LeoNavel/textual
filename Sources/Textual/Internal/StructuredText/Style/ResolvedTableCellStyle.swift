@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   // NB: Enables environment resolution in `TableCellStyle`
   struct ResolvedTableCellStyle<S: TableCellStyle>: View {
@@ -17,6 +18,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.TableCellStyle {
   @MainActor func resolve(configuration: Configuration) -> some View {
     StructuredText.ResolvedTableCellStyle(self, configuration: configuration)

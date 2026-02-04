@@ -15,6 +15,7 @@ import SwiftUI
   typealias FontDescriptor = UIFontDescriptor
 #endif
 
+@available(iOS 18.0, *)
 extension FontDescriptor {
   static func preferredFontDescriptor(
     withTextStyle style: Font.TextStyle,
@@ -80,6 +81,7 @@ extension PlatformFont.TextStyle {
 }
 
 #if canImport(UIKit)
+@available(iOS 18.0, *)
   extension PlatformFont {
     static func custom(
       _ name: String,

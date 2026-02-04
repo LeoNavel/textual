@@ -1,6 +1,7 @@
 #if TEXTUAL_ENABLE_TEXT_SELECTION
   import SwiftUI
 
+  @available(iOS 18.0, *)
   extension TextLayoutCollection {
     var startPosition: TextPosition {
       TextPosition(
@@ -296,6 +297,7 @@
     }
   }
 
+  @available(iOS 18.0, *)
   extension TextLayoutCollection {
     fileprivate func reconcilePosition(
       _ position: TextPosition,

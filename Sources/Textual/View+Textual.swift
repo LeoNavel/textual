@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension View {
   /// Provides access to Textual-specific modifiers.
   ///
@@ -14,6 +15,7 @@ extension View {
   @inlinable public var textual: TextualNamespace<Self> { .init(self) }
 }
 
+@available(iOS 18.0, *)
 extension TextualNamespace where Base: View {
   /// Sets the spacing above and below the current block.
   @MainActor public func blockSpacing(_ blockSpacing: StructuredText.BlockSpacing) -> some View {

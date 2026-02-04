@@ -3,6 +3,7 @@ import SwiftUI
 /// Replaces the font attribute.
 ///
 /// Pass `nil` to clear any explicit font and let the surrounding style decide.
+@available(iOS 18.0, *)
 public struct FontProperty: TextProperty {
   private let font: Font?
 
@@ -19,6 +20,7 @@ public struct FontProperty: TextProperty {
   }
 }
 
+@available(iOS 18.0, *)
 extension TextProperty where Self == FontProperty {
   /// Sets the font attribute.
   public static func font(_ font: Font?) -> Self {

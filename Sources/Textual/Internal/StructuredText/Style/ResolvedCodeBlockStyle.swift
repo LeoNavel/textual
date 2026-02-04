@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   // NB: Enables environment resolution in `CodeBlockStyle`
   struct ResolvedCodeBlockStyle<S: CodeBlockStyle>: View {
@@ -17,6 +18,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.CodeBlockStyle {
   @MainActor func resolve(configuration: Configuration) -> some View {
     StructuredText.ResolvedCodeBlockStyle(self, configuration: configuration)

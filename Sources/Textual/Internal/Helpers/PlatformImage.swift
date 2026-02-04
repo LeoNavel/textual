@@ -6,6 +6,7 @@ import SwiftUI
   typealias PlatformImage = NSImage
 #endif
 
+@available(iOS 18.0, *)
 extension PlatformImage {
   static func resolve(
     _ name: String,
@@ -38,6 +39,7 @@ extension PlatformImage {
   }
 }
 
+@available(iOS 18.0, *)
 extension SwiftUI.Image {
   init(_ platformImage: PlatformImage) {
     #if canImport(UIKit)

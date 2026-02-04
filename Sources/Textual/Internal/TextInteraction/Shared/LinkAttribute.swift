@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 struct LinkAttribute: TextAttribute {
   var url: URL
 
@@ -8,6 +9,7 @@ struct LinkAttribute: TextAttribute {
   }
 }
 
+@available(iOS 18.0, *)
 extension Text.Layout.Run {
   var url: URL? {
     self[LinkAttribute.self]?.url

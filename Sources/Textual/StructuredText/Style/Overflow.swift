@@ -34,6 +34,7 @@ public enum OverflowState: Hashable {
 ///
 /// - Note: You should always use `Overflow` if your custom style needs horizontal scrolling.
 ///   Using a horizontal `ScrollView` directly will interfere with text selection gestures.
+@available(iOS 18.0, *)
 public struct Overflow<Content: View>: View {
   @Environment(\.overflowMode) private var mode
   @State private var containerWidth: CGFloat?

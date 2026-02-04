@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// A block quote style inspired by GitHub’s rendering.
   public struct GitHubBlockQuoteStyle: BlockQuoteStyle {
@@ -20,6 +21,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.BlockQuoteStyle where Self == StructuredText.GitHubBlockQuoteStyle {
   /// A GitHub-like block quote style.
   public static var gitHub: Self {
@@ -27,6 +29,7 @@ extension StructuredText.BlockQuoteStyle where Self == StructuredText.GitHubBloc
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   StructuredText(
     markdown: """

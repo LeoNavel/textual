@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension InlineStyle {
   /// The GitHub inline style.
   ///

@@ -1,6 +1,7 @@
 import SwiftUI
 
 /// Applies a small caps font variant.
+@available(iOS 18.0, *)
 public struct SmallCapsProperty: TextProperty {
   /// Creates a small caps property.
   public init() {}
@@ -11,6 +12,7 @@ public struct SmallCapsProperty: TextProperty {
   }
 }
 
+@available(iOS 18.0, *)
 extension TextProperty where Self == SmallCapsProperty {
   /// Applies a small caps font variant.
   public static var smallCaps: Self { .init() }

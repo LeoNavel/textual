@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The properties of a heading passed to a `HeadingStyle`.
   public struct HeadingStyleConfiguration {
@@ -33,6 +34,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension EnvironmentValues {
   @usableFromInline
   @Entry var headingStyle: any StructuredText.HeadingStyle = .default

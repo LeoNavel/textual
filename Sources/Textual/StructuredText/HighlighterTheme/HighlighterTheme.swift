@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// A theme used to style syntax-highlighted code blocks.
   ///
@@ -31,6 +32,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension EnvironmentValues {
   @usableFromInline
   @Entry var highlighterTheme: StructuredText.HighlighterTheme = .default

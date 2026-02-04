@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   // NB: Enables environment resolution in `OrderedListMarker`
   struct ResolvedOrderedListMarker<M: OrderedListMarker>: View {
@@ -17,6 +18,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.OrderedListMarker {
   @MainActor func resolve(configuration: Configuration) -> some View {
     StructuredText.ResolvedOrderedListMarker(self, configuration: configuration)

@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The default paragraph style used by ``StructuredText/DefaultStyle``.
   public struct DefaultParagraphStyle: ParagraphStyle {
@@ -14,6 +15,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.ParagraphStyle where Self == StructuredText.DefaultParagraphStyle {
   /// The default paragraph style.
   public static var `default`: Self {
@@ -21,6 +23,7 @@ extension StructuredText.ParagraphStyle where Self == StructuredText.DefaultPara
   }
 }
 
+@available(iOS 18.0, *)
 @available(tvOS, unavailable)
 @available(watchOS, unavailable)
 #Preview {

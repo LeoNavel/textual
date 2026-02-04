@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   struct BlockContent<Content: AttributedStringProtocol>: View {
     private let parent: PresentationIntent.IntentType?
@@ -23,6 +24,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText {
   struct Block: View {
     private let intent: PresentationIntent.IntentType?

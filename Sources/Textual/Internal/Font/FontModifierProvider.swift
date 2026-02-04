@@ -1,10 +1,12 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 struct FontModifierProvider<Base: FontProvider, Modifier: FontModifier> {
   var base: Base
   var modifier: Modifier
 }
 
+@available(iOS 18.0, *)
 extension FontModifierProvider: FontProvider {
   var scale: CGFloat {
     get { base.scale }

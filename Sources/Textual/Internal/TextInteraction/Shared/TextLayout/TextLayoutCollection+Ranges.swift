@@ -1,6 +1,7 @@
 #if TEXTUAL_ENABLE_TEXT_SELECTION
   import SwiftUI
 
+  @available(iOS 18.0, *)
   extension TextLayoutCollection {
     @available(macOS 10.0, *)
     @available(iOS, unavailable)

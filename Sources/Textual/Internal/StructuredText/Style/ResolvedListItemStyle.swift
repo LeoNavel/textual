@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   // NB: Enables environment resolution in `ListItemStyle`
   struct ResolvedListItemStyle<S: ListItemStyle>: View {
@@ -17,6 +18,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.ListItemStyle {
   @MainActor func resolve(configuration: Configuration) -> some View {
     StructuredText.ResolvedListItemStyle(self, configuration: configuration)

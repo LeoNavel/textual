@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The default table style used by ``StructuredText/DefaultStyle``.
   public struct DefaultTableStyle: TableStyle {
@@ -27,6 +28,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.TableStyle where Self == StructuredText.DefaultTableStyle {
   /// The default table style.
   public static var `default`: Self {
@@ -34,6 +36,7 @@ extension StructuredText.TableStyle where Self == StructuredText.DefaultTableSty
   }
 }
 
+@available(iOS 18.0, *)
 @available(tvOS, unavailable)
 @available(watchOS, unavailable)
 #Preview {

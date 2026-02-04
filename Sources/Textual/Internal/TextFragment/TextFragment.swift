@@ -25,6 +25,7 @@ import SwiftUI
 // TextFragment is used by InlineText and StructuredText (via BlockContent) to render
 // attributed content with inline attachments, links, and selection.
 
+@available(iOS 18.0, *)
 struct TextFragment<Content: AttributedStringProtocol>: View {
   @Environment(\.textEnvironment) private var textEnvironment
   @State private var textBuilder: TextBuilder?
@@ -58,18 +59,21 @@ struct TextFragment<Content: AttributedStringProtocol>: View {
 struct TextFragmentAttribute: TextAttribute {
 }
 
+@available(iOS 18.0, *)
 extension Text.Layout {
   var isTextFragment: Bool {
     first?.first?[TextFragmentAttribute.self] != nil
   }
 }
 
+@available(iOS 18.0, *)
 extension CoordinateSpaceProtocol where Self == NamedCoordinateSpace {
   static var textContainer: NamedCoordinateSpace {
     .named("textContainer")
   }
 }
 
+@available(iOS 18.0, *)
 extension GeometryProxy {
   fileprivate var textContainerSize: CGSize? {
     bounds(of: .textContainer)?.size

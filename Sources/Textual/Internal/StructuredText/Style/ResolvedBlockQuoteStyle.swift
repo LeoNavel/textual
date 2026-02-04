@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   // NB: Enables environment resolution in `BlockQuoteStyle`
   struct ResolvedBlockQuoteStyle<S: BlockQuoteStyle>: View {
@@ -17,6 +18,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.BlockQuoteStyle {
   @MainActor func resolve(configuration: Configuration) -> some View {
     StructuredText.ResolvedBlockQuoteStyle(self, configuration: configuration)

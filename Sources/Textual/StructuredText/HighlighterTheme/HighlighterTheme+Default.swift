@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText.HighlighterTheme {
   /// The default syntax-highlighting theme used by Textual.
   public static let `default` = Self(

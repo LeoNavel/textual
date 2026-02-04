@@ -1,6 +1,7 @@
 import Foundation
 
 /// Sets a tracking value attribute.
+@available(iOS 18.0, *)
 public struct TrackingProperty: TextProperty {
   private let tracking: CGFloat
 
@@ -17,6 +18,7 @@ public struct TrackingProperty: TextProperty {
   }
 }
 
+@available(iOS 18.0, *)
 extension TextProperty where Self == TrackingProperty {
   /// Sets the tracking value.
   public static func tracking(_ tracking: CGFloat) -> Self {

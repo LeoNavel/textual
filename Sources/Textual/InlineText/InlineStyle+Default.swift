@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension InlineStyle {
   /// The default inline style used by ``InlineText`` and ``StructuredText``.
   ///

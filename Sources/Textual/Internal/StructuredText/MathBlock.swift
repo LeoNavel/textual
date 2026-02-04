@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   struct MathBlock: View {
     @Environment(\.paragraphStyle) private var paragraphStyle

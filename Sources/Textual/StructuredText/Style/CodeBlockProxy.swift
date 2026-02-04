@@ -1,6 +1,7 @@
 import SwiftUI
 import UniformTypeIdentifiers
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// A proxy for a rendered code block that custom code block styles can use.
   public struct CodeBlockProxy {

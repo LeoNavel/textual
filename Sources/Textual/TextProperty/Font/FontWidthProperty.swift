@@ -1,6 +1,7 @@
 import SwiftUI
 
 /// Applies a font width (condensed/expanded).
+@available(iOS 18.0, *)
 public struct FontWidthProperty: TextProperty {
   private let width: Font.Width
 
@@ -15,6 +16,7 @@ public struct FontWidthProperty: TextProperty {
   }
 }
 
+@available(iOS 18.0, *)
 extension TextProperty where Self == FontWidthProperty {
   /// Applies the given width to the font.
   public static func fontWidth(_ width: Font.Width) -> Self {

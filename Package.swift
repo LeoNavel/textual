@@ -5,11 +5,7 @@ import PackageDescription
 let package = Package(
   name: "textual",
   platforms: [
-    .macOS(.v15),
-    .iOS(.v18),
-    .tvOS(.v18),
-    .watchOS(.v11),
-    .visionOS(.v2),
+    .iOS(.v15),
   ],
   products: [
     .library(name: "Textual", targets: ["Textual"])
@@ -17,7 +13,8 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/pointfreeco/swift-concurrency-extras", from: "1.3.1"),
     .package(url: "https://github.com/pointfreeco/swift-snapshot-testing", from: "1.18.7"),
-    .package(url: "https://github.com/gonzalezreal/swiftui-math", from: "0.1.0"),
+    // we can use .package(url: "https://github.com/gonzalezreal/swiftui-math", from: "0.1.0"), from iOS 17.0
+    .package(url: "https://github.com/leonavel/swiftui-math", from: "0.1.0"),
   ],
   targets: [
     .target(

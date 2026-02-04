@@ -19,6 +19,7 @@ struct TextStyleFontProvider {
   var scale: CGFloat = 1
 }
 
+@available(iOS 18.0, *)
 extension TextStyleFontProvider: FontProvider {
   func size(in environment: TextEnvironmentValues) -> CGFloat {
     FontDescriptor.preferredFontDescriptor(

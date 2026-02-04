@@ -22,6 +22,7 @@ public struct TextualNamespace<Base> {
   @inlinable public init(_ base: Base) { self.base = base }
 }
 
+@available(iOS 18.0, *)
 extension TextualNamespace: Sendable where Base: Sendable {}
 
 /// A type that opts into the `.textual` namespace.

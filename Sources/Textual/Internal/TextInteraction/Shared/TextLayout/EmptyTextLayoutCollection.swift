@@ -1,6 +1,7 @@
 #if TEXTUAL_ENABLE_TEXT_SELECTION
   import SwiftUI
 
+  @available(iOS 18.0, *)
   struct EmptyTextLayoutCollection: TextLayoutCollection {
     var layouts: [any TextLayout] {
       []

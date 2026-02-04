@@ -1,5 +1,6 @@
 import Foundation
 
+@available(iOS 18.0, *)
 extension StructuredText.HighlighterTheme {
   /// An identifier for a syntax token.
   ///
@@ -21,6 +22,7 @@ extension StructuredText.HighlighterTheme {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.HighlighterTheme.TokenType {
   // General purpose
   public static let plain: Self = "plain"

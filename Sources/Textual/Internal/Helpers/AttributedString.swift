@@ -1,5 +1,6 @@
 import Foundation
 
+@available(iOS 18.0, *)
 extension AttributedStringProtocol {
   var isMathBlock: Bool {
     let attachments = self.attachments()
@@ -155,6 +156,7 @@ extension PresentationIntent {
 
 extension NSAttributedString.Key: TextualCompatible {}
 
+@available(iOS 18.0, *)
 extension TextualNamespace where Base == NSAttributedString.Key {
   static var attachment: Base {
     .init(AttributeScopes.TextualAttributes.AttachmentAttribute.name)

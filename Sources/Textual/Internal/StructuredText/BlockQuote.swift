@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   struct BlockQuote: View {
     @Environment(\.blockQuoteStyle) private var blockQuoteStyle

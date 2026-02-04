@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// The default block quote style used by ``StructuredText/DefaultStyle``.
   public struct DefaultBlockQuoteStyle: BlockQuoteStyle {
@@ -31,6 +32,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.BlockQuoteStyle where Self == StructuredText.DefaultBlockQuoteStyle {
   /// The default block quote style.
   public static var `default`: Self {
@@ -38,6 +40,7 @@ extension StructuredText.BlockQuoteStyle where Self == StructuredText.DefaultBlo
   }
 }
 
+@available(iOS 18.0, *)
 @available(tvOS, unavailable)
 @available(watchOS, unavailable)
 #Preview {

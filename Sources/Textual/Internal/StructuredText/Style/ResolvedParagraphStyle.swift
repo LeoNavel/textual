@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   // NB: Enables environment resolution in `ParagraphStyle`
   struct ResolvedParagraphStyle<S: ParagraphStyle>: View {
@@ -17,6 +18,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.ParagraphStyle {
   @MainActor func resolve(configuration: Configuration) -> some View {
     StructuredText.ResolvedParagraphStyle(self, configuration: configuration)

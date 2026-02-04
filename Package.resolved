@@ -1,5 +1,5 @@
 {
-  "originHash" : "6830735cf1642029fd8d0de11c899e009d69df72c78d3306a3f5a4e839b891b9",
+  "originHash" : "5b669fb5d3131c25d65eeb1cb69fed24b32aaa9937df26d26faedf58689be24b",
   "pins" : [
     {
       "identity" : "swift-concurrency-extras",
@@ -35,6 +35,15 @@
       "state" : {
         "revision" : "0687f71944021d616d34d922343dcef086855920",
         "version" : "600.0.1"
+      }
+    },
+    {
+      "identity" : "swiftui-math",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/leonavel/swiftui-math",
+      "state" : {
+        "revision" : "3c882651550e9c362e1542705e1d271bfe932333",
+        "version" : "0.1.0"
       }
     },
     {

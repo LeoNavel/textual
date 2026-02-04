@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// A GitHub-like set of styles for structured text.
   ///
@@ -22,6 +23,7 @@ extension StructuredText {
   }
 }
 
+@available(iOS 18.0, *)
 extension StructuredText.Style where Self == StructuredText.GitHubStyle {
   /// A GitHub-like structured text style.
   public static var gitHub: Self {

@@ -1,5 +1,6 @@
 import SwiftUI
 
+@available(iOS 18.0, *)
 extension StructuredText {
   /// A collection of styles that control how `StructuredText` renders each block type.
   ///

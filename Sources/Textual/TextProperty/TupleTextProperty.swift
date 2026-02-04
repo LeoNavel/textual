@@ -1,5 +1,6 @@
 import Foundation
 
+@available(iOS 18.0, *)
 struct TupleTextProperty<each P: TextProperty>: TextProperty {
   var properties: (repeat each P)
 
