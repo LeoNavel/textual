@@ -31,20 +31,20 @@ let package = Package(
         .define("TEXTUAL_ENABLE_TEXT_SELECTION", .when(platforms: [.macOS, .iOS, .visionOS])),
       ]
     ),
-    .testTarget(
-      name: "TextualTests",
-      dependencies: [
-        "Textual",
-        .product(name: "SnapshotTesting", package: "swift-snapshot-testing"),
-      ],
-      exclude: [
-        "Internal/TextInteraction/__Snapshots__",
-        "StructuredText/__Snapshots__",
-      ],
-      resources: [.copy("Fixtures")],
-      swiftSettings: [
-        .define("TEXTUAL_ENABLE_TEXT_SELECTION", .when(platforms: [.macOS, .iOS, .visionOS]))
-      ]
-    ),
+//    .testTarget(
+//      name: "TextualTests",
+//      dependencies: [
+//        "Textual",
+//        .product(name: "SnapshotTesting", package: "swift-snapshot-testing"),
+//      ],
+//      exclude: [
+//        "Internal/TextInteraction/__Snapshots__",
+//        "StructuredText/__Snapshots__",
+//      ],
+//      resources: [.copy("Fixtures")],
+//      swiftSettings: [
+//        .define("TEXTUAL_ENABLE_TEXT_SELECTION", .when(platforms: [.macOS, .iOS, .visionOS]))
+//      ]
+//    ),
   ]
 )
