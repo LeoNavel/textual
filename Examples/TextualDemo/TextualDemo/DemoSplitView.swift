@@ -45,6 +45,7 @@ extension DemoItem {
     }
   }
 
+  @available(iOS 18.0, *)
   @ViewBuilder
   var destination: some View {
     switch self {
@@ -82,6 +83,7 @@ extension DemoItem {
   }
 }
 
+@available(iOS 18.0, *)
 struct DemoSplitView: View {
   @Environment(\.horizontalSizeClass) private var horizontalSizeClass
   @State private var selection: DemoItem?
@@ -122,6 +124,7 @@ struct DemoSplitView: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   DemoSplitView()
 }

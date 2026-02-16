@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct InlineTextDemo: View {
   var body: some View {
     Form {
@@ -49,6 +50,7 @@ struct InlineTextDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 extension InlineStyle {
   fileprivate static var custom: InlineStyle {
     InlineStyle()
@@ -64,6 +66,7 @@ extension InlineStyle {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   InlineTextDemo()
 }

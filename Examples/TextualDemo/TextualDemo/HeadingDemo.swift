@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct HeadingDemo: View {
   private let content = """
     # A Calm Start :ablobwave:
@@ -46,6 +47,7 @@ struct HeadingDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   HeadingDemo()
 }

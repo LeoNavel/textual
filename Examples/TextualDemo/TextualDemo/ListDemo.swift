@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct ListDemo: View {
   var body: some View {
     Form {
@@ -40,6 +41,7 @@ struct ListDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   ListDemo()
 }

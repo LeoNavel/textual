@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct GitHubReadmeDemo: View {
   private let about = """
     This screen shows how **Textual** renders a repository’s `README.md`
@@ -83,6 +84,7 @@ extension View {
   }
 }
 
+@available(iOS 18.0, *)
 extension GitHubReadmeDemo {
   @MainActor @Observable final class Model {
     struct State: Equatable, Sendable {
@@ -137,6 +139,7 @@ extension GitHubReadmeDemo {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   GitHubReadmeDemo()
 }

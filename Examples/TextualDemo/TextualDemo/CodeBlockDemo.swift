@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct CodeBlockDemo: View {
   @State private var wrapCode = false
 
@@ -59,6 +60,7 @@ struct CodeBlockDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   CodeBlockDemo()
 }

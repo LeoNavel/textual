@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct StructuredTextDemo: View {
   @State private var wrapCode = false
 
@@ -107,6 +108,7 @@ struct StructuredTextDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   StructuredTextDemo()
 }

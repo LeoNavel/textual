@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct BlockQuoteDemo: View {
   private let content = """
     > _“Everything was fine until it wasn’t”_ a realization usually followed by a
@@ -39,6 +40,7 @@ struct BlockQuoteDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   BlockQuoteDemo()
 }

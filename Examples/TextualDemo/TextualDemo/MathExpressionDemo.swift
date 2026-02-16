@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct MathExpressionDemo: View {
   var body: some View {
     Form {
@@ -49,6 +50,7 @@ struct MathExpressionDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   MathExpressionDemo()
 }

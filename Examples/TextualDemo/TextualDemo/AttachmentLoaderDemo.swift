@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct AttachmentLoaderDemo: View {
   var body: some View {
     Form {
@@ -39,6 +40,7 @@ struct AttachmentLoaderDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   AttachmentLoaderDemo()
 }

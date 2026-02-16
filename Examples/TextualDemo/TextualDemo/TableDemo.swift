@@ -1,6 +1,7 @@
 import SwiftUI
 import Textual
 
+@available(iOS 18.0, *)
 struct TableDemo: View {
   @State private var relativeWidth: CGFloat = 2.1
 
@@ -90,6 +91,7 @@ struct TableDemo: View {
   }
 }
 
+@available(iOS 18.0, *)
 #Preview {
   TableDemo()
 }
