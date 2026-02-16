@@ -75,8 +75,14 @@ extension AttributedString {
     }
 
     private struct Boundary: Equatable {
-      let index: AttributedString.Runs.Index
+      private let _index: AttributedString.Runs.Index!
+      var index: AttributedString.Runs.Index { _index }
       let intent: PresentationIntent.IntentType?
+
+      init(index: AttributedString.Runs.Index, intent: PresentationIntent.IntentType?) {
+        self._index = index
+        self.intent = intent
+      }
     }
 
     typealias Element = BlockRun
