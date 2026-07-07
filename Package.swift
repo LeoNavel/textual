@@ -27,8 +27,12 @@ let package = Package(
         .process("Internal/Highlighter/Prism")
       ],
       swiftSettings: [
-        .define("TEXTUAL_ENABLE_LINKS", .when(platforms: [.macOS, .iOS, .watchOS, .visionOS])),
-        .define("TEXTUAL_ENABLE_TEXT_SELECTION", .when(platforms: [.macOS, .iOS, .visionOS])),
+        .define(
+          "TEXTUAL_ENABLE_LINKS",
+          .when(platforms: [.macOS, .macCatalyst, .iOS, .watchOS, .visionOS])),
+        .define(
+          "TEXTUAL_ENABLE_TEXT_SELECTION",
+          .when(platforms: [.macOS, .macCatalyst, .iOS, .visionOS])),
       ]
     ),
 //    .testTarget(
@@ -43,7 +47,9 @@ let package = Package(
 //      ],
 //      resources: [.copy("Fixtures")],
 //      swiftSettings: [
-//        .define("TEXTUAL_ENABLE_TEXT_SELECTION", .when(platforms: [.macOS, .iOS, .visionOS]))
+//        .define(
+//          "TEXTUAL_ENABLE_TEXT_SELECTION",
+//          .when(platforms: [.macOS, .macCatalyst, .iOS, .visionOS]))
 //      ]
 //    ),
   ]
